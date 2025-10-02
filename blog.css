@@ -1,0 +1,58 @@
+body{
+    border: 5px solid white;
+    margin: 0;
+    padding: 30px;
+    background-color: #ff99cc88;
+}
+.page{
+    border: 8px solid white;
+    width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+    box-shadow: 0 0 20px
+    rgba(0, 0, 0, 0.3);
+}
+.autobiography{
+    background-color: #ff99cc88;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px
+    rgba(0, 0, 0, 0.1);
+    font-family: "Georgia", serif;
+    font-size: 18px;
+    text-align: justify;
+    line-height: 1.7; 
+}
+.one{
+    text-align: center;
+    font-weight: bold;
+    font-size: 18px;
+}
+.page2{
+    border: 8px solid white;
+    width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+    box-shadow: 0 0 20px
+    rgba(0, 0, 0, 0.3);
+}
+.info-content{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+.info-text{
+    flex: 1;
+    font-size: 18px;
+    line-height: 1.5;
+}
+.page2 img{
+    width: 150px;
+    height: auto;
+    border-radius: 50%;
+    margin-left: 20px;
+    object-fit: cover;
+}
+.Info{
+    font-size: 36px;
+}
